@@ -1,18 +1,28 @@
-html{
-            font-size: 22px;
-        }
+html {
+  font-size: 22px;
+}
 
-        body{
-            background-color:#333;
-            color: whitesmoke;
-        }
+body {
+  background-color: #333;
+  color: whitesmoke;
+}
 
-        a{
-            color: rgb(135, 241, 241);
-        }
+a {
+  color: rgb(135, 241, 241);
+}
 
-        a:hover,a:active{
-            color: rgb(92, 68, 250);
-        }
+a:hover,
+a:active {
+  color: rgb(92, 68, 250);
+}
 
-       
+table,
+tr,
+th,
+td,
+caption {
+  border: 1px solid #eee;
+  font-family: "Courier New", Courier, monospace;
+  border-collapse: collapse;
+  padding: 0.5rem;
+}
