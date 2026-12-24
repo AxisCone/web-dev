@@ -18,8 +18,9 @@
 
       <nav aria-label="primary-navigation">
         <ul>
-          <li><a href="#html">HTML</a></li>
+          <li><a href="#Html">HTML</a></li>
           <li><a href="#vacation">Vacation</a></li>
+          <li><a href="#Contact">Contact me</a></li>
         </ul>
       </nav>
     </header>
@@ -32,97 +33,110 @@
         <p>This is my first web page.</p>
 
         <section>
-            <h3>HTML5</h3>
-        <img
-          src="img/html_logo_300x300.png"
-          alt="HTML5logo"
-          width="300"
-          height="300"
-        />
+          <h3>HTML5</h3>
+          <img
+            src="img/html_logo_300x300.png"
+            alt="HTML5logo"
+            width="300"
+            height="300"
+          />
 
-        <figure>
-          <figcaption>
-            <p>An exmaple of HTML code</p>
-            <code> &lt;h1&gtHello World!&lth1&gt </code>
-          </figcaption>
-        </figure>
-</section>
+          <figure>
+            <figcaption>
+              <p>An exmaple of HTML code</p>
+              <code> &lt;h1&gtHello World!&lth1&gt </code>
+            </figcaption>
+          </figure>
+        </section>
 
-<section>
-        <h3>My Daily Schedule</h3>
-        <p>Let me tell you how:</p>
+        <section>
+          <h3>My Daily Schedule</h3>
+          <p>Let me tell you how:</p>
 
-        <ol>
-          <li>...I learn more about web dev.</li>
-          <li>...I plan out my schedule.</li>
-          <li>
-            ...I use resources from
-            <abbr title="Mozilla Developer Network">
-              <a href="https://developer.mozilla.org/en-US/">MDN</a></abbr
-            >
-          </li>
-        </ol>
-        <aside>
+          <ol>
+            <li>...I learn more about web dev.</li>
+            <li>...I plan out my schedule.</li>
+            <li>
+              ...I use resources from
+              <abbr title="Mozilla Developer Network">
+                <a href="https://developer.mozilla.org/en-US/">MDN</a></abbr
+              >
+            </li>
+          </ol>
+          <aside>
             <details>
-                <summary>Guess <mark>how many hrs</mark> I code per day?</summary>
-                <p>I start at <time datetime="07:00">7 am</time> and code <time datetime="PT3H">3 hrs</time> every morning.</p>
+              <summary>Guess <mark>how many hrs</mark> I code per day?</summary>
+              <p>
+                I start at <time datetime="07:00">7 am</time> and code
+                <time datetime="PT3H">3 hrs</time> every morning.
+              </p>
             </details>
-        </aside>
+          </aside>
 
-        <br>
-        <table>
-          <caption>My Daily Schedule</caption>
-          <thead>
-          <tr>
-            <th>&nbsp;</th>
-            <th>Time</th>
-          <th>Activity</th>
-          </tr>
-          </thead>
-          <tbody>
-          <tr> 
-            <th>Morning</th>
-            <td><time datetime="08:00">8am</time>-
-              <time datetime="11:00">11am</time>
-            </td>
-            <td>Write code</td>
-          </tr>
-          <tr>
-            <th>Break</th>
-            <td><time datetime="11:00">11am</time>-
-              <time datetime="12:00">12pm</time>
-            </td>
-            <td>Eat lunch</td>
-          </tr>
-          <tr>
-            <th>Afternoon</th>
-            <td><time datetime="13:00">1pm</time>-
-              <time datetime="17:00">5pm</time>
-            </td>
-            <td>Study for other courses</td>
-          </tr>
+          <br />
+          <table>
+            <caption>
+              My Daily Schedule
+            </caption>
+            <thead>
+              <tr>
+                <th>&nbsp;</th>
+                <th scope="col">Time</th>
+                <th scope="col">Activity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Morning</th>
+                <td>
+                  <time datetime="08:00">8am</time>-
+                  <time datetime="11:00">11am</time>
+                </td>
+                <td>Write code</td>
+              </tr>
+              <tr>
+                <th scope="row">Break</th>
+                <td>
+                  <time datetime="11:00">11am</time>-
+                  <time datetime="12:00">12pm</time>
+                </td>
+                <td>Eat lunch</td>
+              </tr>
+              <tr>
+                <th scope="col">Afternoon</th>
+                <td>
+                  <time datetime="13:00">1pm</time>-
+                  <time datetime="17:00">5pm</time>
+                </td>
+                <td>Study for other courses</td>
+              </tr>
 
-          <!-- <tr>
+              <!-- <tr>
             <td colspan="2">Free time</td>
           </tr> -->
 
-          <tr>
-            <td rowspan="2">All other Times</td>
-            <td>Free time</td>
-          </tr>
+              <tr>
+                <th scope="col">Evening</th>
+                <td rowspan="2">All other Times</td>
+                <td>Free time</td>
+              </tr>
 
-          <tr>
-            <td>Sleep</td>
-          </tr>
-          </tbody>
-          <tfoot>
-            <tr>
-              <td colspan="2">And that's what I do everyday, 5 days a week .Just Eat ,sleep , code ..and recharge! </td>
-            </tr>
-          </tfoot>
-        </table>
+              <tr>
+                <th scope="row">Night</th>
+                <td>Sleep</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">
+                  And that's what I do everyday, 5 days a week .Just Eat ,sleep
+                  , code ..and recharge!
+                </td>
+              </tr>
+            </tfoot>
+          </table>
         </section>
-    </article>
+      </article>
       <hr />
 
       <article id="vacation">
@@ -131,55 +145,145 @@
         <p>I live in <abbr title="Kansas">KS</abbr> so I want visit a beach.</p>
 
         <section>
-        <h3>Places I'd Like to Visit</h3>
-        <p>I've heard good things about the Caribbean.</p>
+          <h3>Places I'd Like to Visit</h3>
+          <p>I've heard good things about the Caribbean.</p>
 
-        <figure>
-          <img
-            src="img/caribbean.jpg"
-            alt="caribbean beach"
-            title="I want to visit caribbean beach"
-            width="400"
-            height="225"
-            loading="lazy"
-          />
-          <figcaption>Caribbean beach getaway</figcaption>
-        </figure>
-        <p>I've heard good things about going here:</p>
-        <address>
-          <li>Margaritaville Island Reserve Riviera Cancún</li>
-          <li>Bahia Petempich Puerto Morelos, Mexico</li>
-          <li>Colonia Morelos, México 77580</li>
-        </address>
-        <figure>
-          <img
-            src="img/vacation.jpg"
-            alt="Vacation place"
-            title="It's 5'o clock"
-            width="400"
-            height="267"
-            loading="lazy"
-          />
-          <figcaption>Vacation place</figcaption>
-        </figure>
+          <figure>
+            <img
+              src="img/caribbean.jpg"
+              alt="caribbean beach"
+              title="I want to visit caribbean beach"
+              width="400"
+              height="225"
+              loading="lazy"
+            />
+            <figcaption>Caribbean beach getaway</figcaption>
+          </figure>
+          <p>I've heard good things about going here:</p>
+          <address>
+            <li>Margaritaville Island Reserve Riviera Cancún</li>
+            <li>Bahia Petempich Puerto Morelos, Mexico</li>
+            <li>Colonia Morelos, México 77580</li>
+          </address>
+          <figure>
+            <img
+              src="img/vacation.jpg"
+              alt="Vacation place"
+              title="It's 5'o clock"
+              width="400"
+              height="267"
+              loading="lazy"
+            />
+            <figcaption>Vacation place</figcaption>
+          </figure>
         </section>
-    
+
+        <hr />
+
+        <!-- TODO: Add more places -->
+        <section>
+          <h3>Place I Want to Avoid</h3>
+          <dl>
+            <dt>North Pole</dt>
+            <dd>I hear this is <strong>cold</strong></dd>
+
+            <dt>South Pole</dt>
+            <dd>This is also <strong>cold</strong></dd>
+
+            <dt>Mountain top</dt>
+            <dd>They are also <strong>cold</strong></dd>
+          </dl>
+        </section>
+      </article>
       <hr />
 
-      <!-- TODO: Add more places -->
-       <section>
-      <h3>Place I Want to Avoid</h3>
-      <dl>
-        <dt>North Pole</dt>
-        <dd>I hear this is <strong>cold</strong></dd>
+      <article id="Contact">
+        <h2>Contact me</h2>
+        <p>I'd really like to hear from you!</p>
 
-        <dt>South Pole</dt>
-        <dd>This is also <strong>cold</strong></dd>
+        <form action="">
+          <p>
+            <label for="FirstName">First Name:</label>
+            <input
+              type="text"
+              name="FirstName"
+              id="FirstName"
+              placeholder="Anmol"
+              autocomplete="on"
+              required
+            />
+          </p>
 
-        <dt>Mountain top</dt>
-        <dd>They are also <strong>cold</strong></dd>
-      </dl>
-      </section>
+          <p>
+            <label for="LastName">Last Name:</label>
+            <input
+              type="text"
+              name="LastName"
+              id="LastName"
+              placeholder="Singh"
+              autocomplete="on"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="Password">Password:</label>
+            <input
+              type="Password"
+              name="Password"
+              id="Password"
+              placeholder="Secret Key"
+              autocomplete="on"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="Phone">Phone:</label>
+            <input
+              type="tel"
+              name="Phone"
+              id="Phone"
+              placeholder="123456789"
+              autocomplete="on"
+              required
+              pattern="[1-9]{2}[0-9]{8}"
+            />
+          </p>
+
+          <p>
+            <label for="Decade"> Favourite Decade:</label>
+            <input
+              type="number"
+              name="Decade"
+              id="Decade"
+              min="1950"
+              max="2020"
+              step="10"
+              value="1980"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="Drinks">Favourite Coffee:</label>
+            <select name="Drinks" id="Drinks" multiple size="5">
+
+              <optgroup label="Coffee">
+                <option value="iced coffee">Iced Coffee</option>
+                <option value="Regular Coffee" selected>Regular Coffee</option>
+              </optgroup>
+
+              <optgroup label="Espresso Drinks">
+                <option value="latte">Latte</option>
+                <option value="Cappuccino">Cappucino</option>
+                <option value="Americano">Americano</option>
+              </optgroup>
+
+              <option value="other">other</option>
+            </select>
+          </p>
+        </form>
       </article>
     </main>
 
