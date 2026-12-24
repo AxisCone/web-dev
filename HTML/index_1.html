@@ -201,7 +201,9 @@
         <h2>Contact me</h2>
         <p>I'd really like to hear from you!</p>
 
-        <form action="">
+        <form action="https://httpbin.org/get" method="get">
+          <fieldset>
+            <legend>Personal Info</legend>
           <p>
             <label for="FirstName">First Name:</label>
             <input
@@ -266,23 +268,85 @@
           </p>
 
           <p>
-            <label for="Drinks">Favourite Coffee:</label>
-            <select name="Drinks" id="Drinks" multiple size="5">
+            <label for="drinks">Favourite Coffee:</label>
 
-              <optgroup label="Coffee">
-                <option value="iced coffee">Iced Coffee</option>
-                <option value="Regular Coffee" selected>Regular Coffee</option>
-              </optgroup>
+    <select name="Drinks" id="drinks" multiple size="5">
 
-              <optgroup label="Espresso Drinks">
-                <option value="latte">Latte</option>
-                <option value="Cappuccino">Cappucino</option>
-                <option value="Americano">Americano</option>
-              </optgroup>
+        <option value="iced coffee">Iced Coffee</option>
+        <option value="regular coffee">Regular Coffee</option>
+        <option value="latte">Latte</option>
+        <option value="cappuccino">Cappuccino</option>
+        <option value="americano">Americano</option>
 
-              <option value="other">other</option>
-            </select>
+    </select>
           </p>
+
+          <p>
+            <label for="sports">Favourite Sports:</label>
+            <input type="text" name="sports" id="sports" list="sports-list" />
+            <datalist id="sports-list">
+              <option value="Cricket"></option>
+              <option value="Football"></option>
+              <option value="Tennis"></option>
+              <option value="Volleyball"></option>
+              <option value="Badminton"></option>
+              <option value="Basketball"></option>
+            </datalist>
+          </p>
+          </fieldset>
+          <br>
+          <fieldset>
+            <legend>What is your favourite food?</legend>
+            <p>
+              <input type="radio" name="food " id="tacos" value="tacos">
+              <label for="Tacos">Tacos</label>
+            </p>
+            <p>
+              <input type="radio" name="food " id="Pizza" value="pizza">
+              <label for="Pizza">Pizza</label>
+            </p>
+            <p>
+              <input type="radio" name="food " id="Burger" value="Burger">
+              <label for="Burger">Burger</label>
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Do you have pets?</legend>
+            <p>
+
+              <input type="checkbox" name="pets" id="dog" value="dog">
+              <label for="dog">Dog</label>
+            </p>
+            <p>
+
+              <input type="checkbox" name="pets" id="cat" value="cat">
+              <label for="cat">Cat</label>
+            </p>
+
+            <p>
+
+              <input type="checkbox" name="pets" id="fish" value="fish">
+              <label for="fish">Fish</label>
+            </p>
+
+            <p>
+              <input type="checkbox" name="otherPet" id="otherPet">
+              <label for="otherPet">Other</label>
+            </p>
+          </fieldset>
+
+          <br>
+          <fieldset>
+            <legend>Send me a note</legend>
+            <label for="message">Your message:</label>
+            <br>
+            <textarea name="message" id="" cols="30" rows="10" placeholder="Type your message here"></textarea>
+          </fieldset>
+
+          <br>
+          <button type="submit">Submit</button>
+          <button type="submit" formaction="https://httpbin.org/post" formmethod="post">Post</button>
+          <button type="reset">Reset</button>
         </form>
       </article>
     </main>
