@@ -1,0 +1,39 @@
+main{
+    font-family: monospace;
+}
+
+body{
+    font-size: 22px;
+    background: black;
+    border: 1px solid white ;
+}
+
+h1{
+    color: rgb(0, 229, 255);
+}
+
+h2{
+    color: rgb(255, 137, 3);
+    
+}
+
+p{
+    color:rgb(138, 229, 115)
+}
+
+.highlight{
+    text-transform: uppercase;
+    color: gold;
+}
+
+.extra{
+    color: rgb(43, 57, 255);
+}
+
+.grey{
+    color: gray;
+}
+
+#second{
+    font-style: italic;
+}
